@@ -2,5 +2,5 @@ requirements.txt
 Dockerfile
 docker-compose.yaml
 .env
-app.__pycache__
+__pycache__/
 .vscode
